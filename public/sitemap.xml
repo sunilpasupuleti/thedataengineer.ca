@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> 
+<url>
+  <loc>https://thedataengineer.ca</loc>
+  <priority>1.0</priority>
+  <changefreq>hourly</changefreq>
+  <lastmod>2023-09-08</lastmod>
+</url>
+<url>
+  <loc>https://thedataengineer.ca/Sunil-Cv.pdf</loc>
+  <changefreq>hourly</changefreq>
+  <lastmod>2023-09-08</lastmod>
+</url>
+<url>
+  <loc>https://thedataengineer.ca/logo.png</loc>
+  <changefreq>hourly</changefreq>
+  <lastmod>2023-09-08</lastmod>
+</url>
+<url>
+  <loc>https://thedataengineer.ca/logo.ico</loc>
+  <changefreq>hourly</changefreq>
+  <lastmod>2023-09-08</lastmod>
+</url>
+<url>
+  <loc>https://thedataengineer.ca/sunil.jpeg</loc>
+  <changefreq>hourly</changefreq>
+  <lastmod>2023-09-08</lastmod>
+</url>
+</urlset>
